@@ -1,0 +1,839 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    overflow-x: hidden;
+}
+.feature{
+    background-image: url(../image/background/slider-homepage1.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 600px;
+    width: 100%;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    height: 80px;
+    width: 100%;
+}
+
+
+.anchor{
+    padding: 10px;
+}
+.anchor:hover{
+     background-color: #ffa68a;
+     padding: 10px;
+     color: #ffffff;
+}
+.now:hover{
+    background-color: rgba(247, 114, 31, 0.933);
+}
+.burger{
+    padding-left: 10px;
+}
+.logo{
+    height: 100px;
+}
+.logo img{
+    height: 60px;
+    padding-top: 20px;
+}
+.search{
+    height: 20px;
+}
+.png{
+    letter-spacing: 20px;
+}
+.anchor{
+    text-decoration: none;
+}
+.anchor1{
+    text-decoration: none;
+}
+.list{
+    list-style-type: none;
+}
+.unorder{
+    display: none;
+}
+.shop{
+    padding-top: 190px;
+    padding-left: 30px;
+    
+}
+.skin{
+    font-size: 35px;
+    font-family: 'El Messiri', sans-serif;
+    padding-left: 40px;
+    color: #212529;
+}
+.aging{
+    font-size: 35px;
+   font-family: 'El Messiri', sans-serif;
+    color: #212529;
+}
+.gentle{
+    font-size: 18px;
+    padding-top: 10px;
+    font-family:'Raleway', sans-serif ;
+    color: #B8B8B8;
+
+}
+.now{
+   background-color: #ffa68a;
+   color: #ffffff;
+   font-size: 10px;
+    height: 40px;
+    width: 30%;
+    border: none;
+
+}
+.now-1{
+   padding-top: 10px;
+   padding-left: 30px;
+}
+.beauty img{
+    height: 400px;
+    width: 300px;
+    margin-top: 60px;
+    padding-left: 20px;
+}
+.feature-3{
+    padding-top: 90px;
+}
+.genuine{
+     font-size: 34px;
+     color: #212528;
+     font-family: 'El Messiri', sans-serif;
+     padding-left: 20px;
+}
+.customers{
+    font-size: 28px;
+    margin-left: 10px;
+     font-family:'Raleway', sans-serif ;
+    color: #999999;
+    margin-top: 30px;
+
+}
+.cream{
+    font-size: 25px;
+    color: #212529;
+    font-family: 'Raleway', sans-serif;
+    margin-top: 40px;
+    padding-left: 10px;
+}
+.para1{
+    font-size: 18px;
+      font-family: 'Raleway', sans-serif;
+      color: #989898;
+      margin-right: 20px;
+      margin-top: 25px;
+      padding-left: 10px;
+}
+.feature4{
+    background-image: url(../image/background/bg-deal-day.jpg);
+    height:40vh;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding-top: 20px;
+}
+.day{
+    font-size: 40px;
+    padding-top: 30px;
+   text-align: center;
+    font-family: 'El Messiri', sans-serif;
+    color: #212529;
+}
+.calendar{
+    padding-left: 30px;
+    padding-top: 40px;
+}
+.calendar img{
+    height: 60px;
+}
+.button2{
+  text-align: center;
+     padding-top: 30px;
+}
+.button2 button{
+    height: 40px;
+    width: 50%;
+    background-color: #ffffff;
+    font-family: 'Raleway', sans-serif;
+    border: none;
+   
+}
+.product22{
+    text-align: center;
+}
+.product{
+   text-align: center;
+}
+.product h2{
+    text-align: center;
+    padding-top: 120px;
+    font-size: 40px;
+    color: #212529;
+     font-family: 'El Messiri', sans-serif;
+}
+.product2{
+    text-align: center;
+    padding-top: 120px;
+}
+.image1{
+    height: 300px;
+}
+.para5{
+     font-size: 20px;
+     color: #B8B8B8;
+     padding-top: 10px;
+}
+.layde{
+    font-size: 25px;
+    font-family: 'Raleway', sans-serif;
+    color: #333333;
+    padding-top: 10px;
+}
+.clean{
+    font-size: 25px;
+    color: #ffa68a;
+    font-family: 'Raleway', sans-serif;
+    padding-top: 10px;
+
+}
+.product3{
+      text-align: center;
+    padding-top: 50px;
+}
+.product4{
+      text-align: center;
+    padding-top: 50px;
+}
+.product5{
+      text-align: center;
+    padding-top: 50px;
+}
+
+.partricsia5{
+   position: relative;
+   text-align: center;
+}
+.product6 img{
+    height: 150px;
+    width: 100%;
+    padding-top: 50px;
+    position: relative;
+}
+.partricsia{
+    height: 150px;
+    width: 150px;
+    border-radius: 100px;
+    position: relative;
+    bottom: 100px;
+    
+}
+.petersen{
+    font-size: 25px;
+    position: relative;
+    bottom: 50px;
+    text-align: center;
+    font-family: 'Raleway', sans-serif;
+}
+.star{
+    position: relative;
+    bottom: 30px;
+    text-align: center;
+}
+.stars1{
+    background-color:#ffffff;
+    color: #ffa68a;
+}
+.hidden{
+     text-align: center;
+    padding-left: 30px;
+    padding-right: 20px;
+    font-family: 'Raleway', sans-serif;
+    color: #212529;
+
+}
+.h1{
+    font-size: 45px;
+    text-align: center;
+    color: #212529;
+      font-family: 'El Messiri', sans-serif;
+   
+}
+.news{
+    padding-top: 100px;
+}
+.lastest-photo{
+    padding-top: 50px;
+}
+.lastest{
+    display: flex;
+    text-align: center;
+   
+
+}
+.lastest1{
+    display: flex;
+    text-align: center;
+     padding-top: 20px;
+}
+.lastest2{
+    display: flex;
+    text-align: center;
+     padding-top: 20px;
+}
+.lastest3{
+    display: flex;
+    text-align: center;
+     padding-top: 20px;
+}
+.lastest4{
+    display: flex;
+    text-align: center;
+     padding-top: 20px;
+}
+.lastest5{
+    display: flex;
+    text-align: center;
+     padding-top: 20px;
+}
+.lastest-logo1{
+      height: 100px;
+      width: 100px;  
+}
+.lastest-logo2{
+    height: 100px;
+    width: 105px;
+}
+.dolorem{
+    text-align: start;
+    font-size: 15px;
+    padding-top: 10px;
+    padding-left: 10px;
+    color:#333333;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  
+}
+.sugar{
+    text-align: start;
+    padding-left: 10px;
+    font-size: 15px;
+    color: #999999;
+    font-family: 'Raleway', sans-serif;
+}
+.dolorem1{
+    display: block;
+    
+}
+.discount{
+    background-image: url(../image/illustration/lastest3.jpg);
+    height: 500px;
+    width: 90%;
+    margin: 0 auto;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+  margin-top: 100px;
+
+}
+.day-10{
+    padding-top: 80px;
+    padding-left: 30px;
+}
+.day-10 h1{
+   font-size: 60px;
+    font-family: 'El Messiri', sans-serif;
+    color: #212529;
+
+}
+.day-10 button{
+    height: 50px;
+    width: 50%;
+    background-color: transparent;
+      font-family: 'Raleway', sans-serif;
+}
+.footer{
+    padding-top: 100px;
+    padding-left: 20px;
+}
+.logo9{
+    height: 70px;
+}
+.para6{
+    font-size: 12px;
+    font-family: 'Raleway', sans-serif;
+    color: #666666;
+    padding-top: 20px;
+}
+.twitter{
+    padding-top: 20px;
+    color: #666666;
+    /* letter-spacing: 20px; */
+    font-size: 15px;
+}
+.twitter img{
+    padding-top: 20px;
+}
+.locate{
+    padding-top: 40px;
+}
+.locate p{
+    font-size: 15px;
+    font-family: 'Raleway', sans-serif; 
+    padding-top: 20px;
+    color: #666666;
+}
+.profile{
+    padding-top: 40px;
+}
+.profile p{
+    font-size: 15px;
+     font-family: 'Raleway', sans-serif;
+    color: #666666;
+    padding-top: 20px;
+
+}
+.letter{
+    padding-top: 30px;
+}
+.letter p{
+    font-size: 15px;
+     font-family: 'Raleway', sans-serif;
+     color: #666666; 
+     padding-top: 20px;
+}
+.form{
+    padding-top: 20px;
+}
+.form input{
+    border: none;
+    color: #666666;
+
+}
+.account{
+    font-size: 30px;
+      font-family: 'El Messiri', sans-serif;
+      color: #333333;
+}
+
+
+
+
+
+@media(min-width:768px)
+{
+    .nav{
+        justify-content: space-between;
+        align-items: center;
+    }
+    .burger{
+       padding-left: 50px;
+    }
+    .png{
+        padding-right: 10px;
+    }
+    .logo img{
+        height: 60px;
+        padding-top: 20px;
+    }
+    .shop{
+        padding-left: 50px;
+    }
+    .skin{
+        font-size: 60px;
+       font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+       padding-left: 90px;
+    }
+    .aging{
+        font-size: 60px;
+         font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+         padding-top: 20px;
+    }
+    .gentle{
+        padding-left: 50px;
+        font-size: 20px;
+        padding-top: 20px;
+    }
+    .now-1{
+        height: 60px;
+        width: 50%;
+        padding-left: 90px;
+       
+    }
+    .beauty img{
+        height: 500px;
+        width: 350px;
+    }
+    .feature-2{
+        display: flex;
+        padding-left: 50px;
+
+    }
+    .genuine{
+        font-size: 50px;
+    }
+    .customers{
+        font-size: 24px;
+    
+    }
+    .feature-3{
+        padding-top: 150px;
+        padding-left: 30px;
+    }
+    .cream{
+        padding-top: 10px;
+    }
+    .para1{
+        padding-top: 20px;
+    }
+    .day{
+        text-align: center;
+    font-size: 48px;
+    padding-top: 20px;
+   
+}
+.calendar{
+   text-align: center;
+    padding-top: 20px;
+}
+.calendar img{
+    height: 90px;
+    padding-right: 20px;
+}
+.button2{
+   text-align: center;
+     padding-top: 30px;
+   
+}
+.button2 button{
+    height: 40px;
+    width: 15%;
+    background-color: #ffffff;
+    color: #333333;
+    font-family: 'Raleway', sans-serif;
+    border: none;
+   
+}
+.product-box1{
+    display: flex;
+   flex-wrap: wrap;
+    align-items: center;
+    width: 100%;
+}
+
+.product2{
+    width: 50%;
+}
+.product3{
+    width: 50%;
+    padding-top: 120px;
+}
+.product4{
+    width: 50%;
+}
+.product5{
+    width: 50%;
+}
+.product-box2{
+    display: flex;
+   flex-wrap: wrap;
+    align-items: center;
+    width: 100%;
+}
+.partricsia5{
+   position: relative;
+   text-align: center;
+  
+}
+.product6 img{
+    height: 500px;
+    width: 100%;
+    padding-top: 50px;
+    position: relative;
+}
+.feature-image2{
+    background-color:#ffffff;
+    position: relative;
+    height: 400px;
+    width: 100%;
+   
+    bottom: 250px;
+}
+.partricsia{
+    height: 150px;
+    width: 150px;
+    border-radius: 100px;
+    position: relative;
+    bottom: 100px;
+  
+    
+}
+.petersen{
+    font-size: 25px;
+    position: relative;
+    bottom: 100px;
+    text-align: center;
+    font-family: 'Raleway', sans-serif;
+}
+.star{
+    position: relative;
+    bottom: 80px;
+    text-align: center;
+}
+.stars1{
+    background-color:#ffffff;
+    color: #ffa68a;
+}
+.hidden{
+    position: relative;
+    bottom: 70px;
+     text-align: center;
+    padding-left: 30px;
+    padding-right: 20px;
+    font-family: 'Raleway', sans-serif;
+    color: #212529;
+
+}
+.lastest-photo{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+    flex-wrap: wrap;
+    padding-left: 30px;
+    position: relative;
+ 
+}
+.lastest{
+    display: flex;
+    text-align: center;
+    width: 50%;
+   
+}
+.lastest1{
+    display: flex;
+    text-align: center;
+      width: 50%;
+}
+.lastest2{
+    display: flex;
+    text-align: center;
+      width: 50%;
+}
+.lastest3{
+    display: flex;
+    text-align: center;
+      width: 50%;
+}
+.lastest4{
+    display: flex;
+    text-align: center;
+      width: 50%;
+}
+.lastest5{
+    display: flex;
+    text-align: center;
+      width: 50%;
+}
+.lastest-logo1{
+      height: 100px;
+      width: 100px;  
+}
+.lastest-logo2{
+    height: 100px;
+    width: 105px;
+}
+.h1{
+    font-size: 60px;
+    position: relative;
+ 
+}
+.dolorem{
+    text-align: start;
+    font-size: 15px;
+   font-family: 'Raleway', sans-serif;
+   
+  
+}
+.sugar{
+    text-align: start;
+    padding-left: 10px;
+    font-size: 15px;
+    color: #999999;
+    font-family: 'Raleway', sans-serif;
+}
+.dolorem1{
+    display: block;
+}
+.discount{
+    position: relative;
+   
+}
+.day-10{
+    padding-top: 60px;
+}
+.one{
+    font-size: 40px;
+     font-family: 'El Messiri', sans-serif; 
+}
+.one1{
+      font-family: 'El Messiri', sans-serif;
+      font-size: 50px;
+}
+.day-10 button{
+    height: 50px;
+    width: 30%;
+}
+.btn2{
+    padding-top: 50px;
+}
+.footer{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    position: relative;
+  
+}
+.letter{
+    padding-top: 10px;
+}
+}
+
+@media(min-width:992px)
+{
+
+    .burger{
+        display: none;
+    }
+    .unorder{
+        display: flex;
+        width: 50%;
+        justify-content: space-evenly;
+        align-items: center;
+    }
+    .anchor{
+        color: #000000;
+        font-size: 15px;
+
+    }
+    .anchor1{
+        background-color: #ffa68a;
+        color: #ffffff;
+        font-size: 15px;
+        padding-bottom: 10px;
+        padding-top: 10px;
+       
+    }
+    .now{
+        font-size: 17px;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        border: none;
+    }
+    .now-1{
+        height: 80px;
+        width: 50%;
+        position: relative;
+        right: 40px;
+
+    }
+    .button2{
+   text-align: center;
+     padding-top: 30px;
+    }
+    .product-box1{
+    display: flex;
+   flex-wrap: nowrap;
+    align-items: center;
+    width: 100%;
+}
+.image1{
+    height: 220px;
+}
+.product4{
+    padding-top: 120px;
+}
+.product5{
+    padding-top: 120px;
+}
+.product-box2{
+    display: flex;
+   flex-wrap: nowrap;
+    align-items: center;
+    width: 100%;
+}
+.partricsia5{
+   position: relative;
+   text-align: center;
+  
+}
+
+.beauty img{
+    height: 700px;
+    width: 100%;
+}
+.feature-image2{
+    background-color:#ffffff;
+    position: relative;
+    height: 400px;
+    width: 100%;
+   
+}
+.partricsia{
+    height:200px;
+    width: 200px;
+    border-radius: 200px;
+    position: relative;
+   
+    
+}
+.petersen{
+    font-size: 25px;
+    position: relative;
+    bottom: 70px;
+    text-align: center;
+    font-family: 'Raleway', sans-serif;
+}
+.star{
+    position: relative;
+    bottom: 40px;
+    text-align: center;
+}
+.stars1{
+    background-color:#ffffff;
+    color: #ffa68a;
+}
+.hidden{
+    position: relative;
+    bottom: 20px;
+     text-align: center;
+    padding-left: 30px;
+    padding-right: 20px;
+    font-family: 'Raleway', sans-serif;
+    color: #212529;
+
+}
+.day-10{
+    padding-left: 400px;
+}
+.lastest-photo{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+    flex-wrap: wrap ;
+    padding-left: 120px;
+    position: relative;
+   
+}
+}
