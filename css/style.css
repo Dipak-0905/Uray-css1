@@ -222,33 +222,33 @@ body{
 }
 
 .partricsia5{
-   position: relative;
+   /* position: relative; */
    text-align: center;
 }
 .product6 img{
     height: 150px;
     width: 100%;
     padding-top: 50px;
-    position: relative;
+    /* position: relative; */
 }
 .partricsia{
-    height: 150px;
+    /* height: 150px;
     width: 150px;
-    border-radius: 100px;
-    position: relative;
-    bottom: 100px;
+    border-radius: 100px; */
+    /* position: relative;
+    bottom: 100px; */
     
 }
 .petersen{
     font-size: 25px;
-    position: relative;
-    bottom: 50px;
+    /* position: relative; */
+    /* bottom: 50px; */
     text-align: center;
     font-family: 'Raleway', sans-serif;
 }
 .star{
-    position: relative;
-    bottom: 30px;
+    /* position: relative; */
+    /* bottom: 30px; */
     text-align: center;
 }
 .stars1{
@@ -334,6 +334,13 @@ body{
 .dolorem1{
     display: block;
     
+}
+.image-product1{
+    background-image: url(../image/illustration/introduce2.jpg);
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
 }
 .discount{
     background-image: url(../image/illustration/lastest3.jpg);
@@ -473,6 +480,7 @@ body{
     .beauty img{
         height: 500px;
         width: 350px;
+        display: flex;
     }
     .feature-2{
         display: flex;
@@ -487,8 +495,13 @@ body{
     
     }
     .feature-3{
-        padding-top: 150px;
-        padding-left: 30px;
+        /* padding-top: 150px;
+        padding-left: 30px; */
+        margin: 0 auto;
+    }
+    .feature-4{
+        margin: 0 auto;
+        
     }
     .cream{
         padding-top: 10px;
@@ -551,7 +564,7 @@ body{
     width: 100%;
 }
 .partricsia5{
-   position: relative;
+   /* position: relative; */
    text-align: center;
   
 }
@@ -559,35 +572,34 @@ body{
     height: 500px;
     width: 100%;
     padding-top: 50px;
-    position: relative;
+    /* position: relative; */
 }
 .feature-image2{
     background-color:#ffffff;
-    position: relative;
-    height: 400px;
+    /* position: relative; */
     width: 100%;
    
-    bottom: 250px;
+    /* bottom: 250px; */
 }
 .partricsia{
-    height: 150px;
+    /* height: 150px; */
     width: 150px;
-    border-radius: 100px;
-    position: relative;
-    bottom: 100px;
+    border-radius: 50%;
+    /* position: relative; */
+    /* bottom: 100px; */
   
     
 }
 .petersen{
     font-size: 25px;
-    position: relative;
-    bottom: 100px;
+    /* position: relative;
+    bottom: 100px; */
     text-align: center;
     font-family: 'Raleway', sans-serif;
 }
 .star{
-    position: relative;
-    bottom: 80px;
+    /* position: relative;
+    bottom: 80px; */
     text-align: center;
 }
 .stars1{
@@ -595,8 +607,8 @@ body{
     color: #ffa68a;
 }
 .hidden{
-    position: relative;
-    bottom: 70px;
+    /* position: relative;
+    bottom: 70px; */
      text-align: center;
     padding-left: 30px;
     padding-right: 20px;
@@ -611,7 +623,7 @@ body{
     text-align: center;
     flex-wrap: wrap;
     padding-left: 30px;
-    position: relative;
+    /* position: relative; */
  
 }
 .lastest{
@@ -655,7 +667,7 @@ body{
 }
 .h1{
     font-size: 60px;
-    position: relative;
+    /* position: relative; */
  
 }
 .dolorem{
@@ -675,10 +687,10 @@ body{
 .dolorem1{
     display: block;
 }
-.discount{
+/* .discount{
     position: relative;
    
-}
+} */
 .day-10{
     padding-top: 60px;
 }
@@ -702,7 +714,7 @@ body{
     justify-content: space-evenly;
     align-items: center;
     flex-wrap: wrap;
-    position: relative;
+    /* position: relative; */
   
 }
 .letter{
@@ -743,7 +755,7 @@ body{
     .now-1{
         height: 80px;
         width: 50%;
-        position: relative;
+        /* position: relative; */
         right: 40px;
 
     }
@@ -756,6 +768,11 @@ body{
    flex-wrap: nowrap;
     align-items: center;
     width: 100%;
+}
+.nav-navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 .image1{
     height: 220px;
@@ -773,40 +790,29 @@ body{
     width: 100%;
 }
 .partricsia5{
-   position: relative;
+   /* position: relative; */
    text-align: center;
   
 }
 
-.beauty img{
-    height: 700px;
-    width: 100%;
-}
+
 .feature-image2{
     background-color:#ffffff;
-    position: relative;
+    /* position: relative; */
     height: 400px;
     width: 100%;
    
 }
-.partricsia{
-    height:200px;
-    width: 200px;
-    border-radius: 200px;
-    position: relative;
-   
-    
-}
 .petersen{
     font-size: 25px;
-    position: relative;
-    bottom: 70px;
+    /* position: relative;
+    bottom: 70px; */
     text-align: center;
     font-family: 'Raleway', sans-serif;
 }
 .star{
-    position: relative;
-    bottom: 40px;
+    /* position: relative;
+    bottom: 40px; */
     text-align: center;
 }
 .stars1{
@@ -814,8 +820,8 @@ body{
     color: #ffa68a;
 }
 .hidden{
-    position: relative;
-    bottom: 20px;
+    /* position: relative;
+    bottom: 20px; */
      text-align: center;
     padding-left: 30px;
     padding-right: 20px;
@@ -833,7 +839,7 @@ body{
     text-align: center;
     flex-wrap: wrap ;
     padding-left: 120px;
-    position: relative;
+    /* position: relative; */
    
-}
+ }
 }
